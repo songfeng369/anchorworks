@@ -1,4 +1,8 @@
-# AnchorWorks（アンカーワークス）
+<p align="center">
+  <img src="anchorworks-logo.png" alt="AnchorWorks ロゴ" width="180">
+</p>
+
+<h1 align="center">AnchorWorks（アンカーワークス）</h1>
 
 **安定した技術基盤を支えるソフトウェア開発パートナー**
 
