@@ -27,17 +27,14 @@
 4. **運用・改善**  
    納品後も保守、改善、機能追加、運用支援を継続します。
 
-## 対応技術
+## 対応技術・開発基盤
 
-- TypeScript / JavaScript
-- Python
-- React / Next.js
-- Node.js
-- PostgreSQL
-- Docker
-- AWS / Azure
-- REST API
-- AI API・生成AI
+- **開発言語**：C / C++、Java、Python、TypeScript / JavaScript
+- **Web・アプリケーション**：React / Next.js、Node.js、REST API
+- **データベース**：PostgreSQL、Oracle Database、MySQL
+- **インフラ・運用**：Linux / Windows、Docker、AWS、Microsoft Azure
+- **システム連携**：API連携、クラウド連携、業務システム連携
+- **AI活用**：AI API連携、生成AI機能の既存システムへの組込み
 
 ## 私たちの価値
 
