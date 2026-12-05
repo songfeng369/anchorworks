@@ -1,17 +1,8 @@
-# AnchorWorks
+# AnchorWorks（アンカーワークス）
 
-**Reliable software engineering and AI solutions for Japanese enterprises.**
+**安定した技術基盤を支えるソフトウェア開発パートナー**
 
-**アンカーワークス株式会社** は、日本企業向けのソフトウェア開発・保守・AIソリューションを提供する開発パートナーです。安定した技術基盤の構築、確実な納品、継続的な改善を重視しています。
-
-## Our Services
-
-- Custom enterprise software development
-- Web application and SaaS development
-- System modernization and maintenance
-- AI and generative AI integration
-- API, cloud, and infrastructure development
-- Offshore and nearshore development support
+アンカーワークス株式会社は、日本企業向けに、業務システム開発、Webアプリケーション開発、保守運用、AIソリューションの提供を行っています。お客様のビジネス目標を理解し、確実な納品、透明性のある進捗管理、長期的に安定して運用できるシステムを重視しています。
 
 ## 提供サービス
 
@@ -20,16 +11,23 @@
 - レガシーシステムの刷新・保守
 - AI・生成AIの導入支援
 - API・クラウド・インフラ開発
-- 日本企業向け開発チーム支援
+- 開発チームの増強・受託開発
 
-## Our Approach
+## 開発の進め方
 
-1. **Understand**: Clarify business goals and technical requirements.
-2. **Design**: Build a clear architecture with transparent trade-offs.
-3. **Deliver**: Use reliable engineering practices and regular progress updates.
-4. **Support**: Maintain, improve, and scale the solution over time.
+1. **要件の整理**  
+   ビジネス課題と技術要件を明確にし、優先順位を確認します。
 
-## Technology
+2. **設計・提案**  
+   要件に適した構成、スケジュール、コスト、リスクを提示します。
+
+3. **開発・検証**  
+   構造化された開発工程、定期的な進捗報告、十分なテストを実施します。
+
+4. **運用・改善**  
+   納品後も保守、改善、機能追加、運用支援を継続します。
+
+## 対応技術
 
 - TypeScript / JavaScript
 - Python
@@ -38,24 +36,28 @@
 - PostgreSQL
 - Docker
 - AWS / Azure
-- REST APIs and modern AI APIs
+- REST API
+- AI API・生成AI
 
-## Core Values
+## 私たちの価値
 
-- **Stability**: Build maintainable systems designed for long-term operation.
-- **Transparency**: Communicate progress, risks, and decisions clearly.
-- **Quality**: Favor robust implementation and practical engineering.
-- **Partnership**: Work as an extension of the customer's team.
+- **安定性**  
+  長期運用を前提として、保守性と拡張性のあるシステムを構築します。
 
-## Portfolio
+- **透明性**  
+  進捗、課題、リスク、判断内容を分かりやすく共有します。
 
-Project announcements and case studies will be published here.
+- **品質**  
+  堅牢な実装と適切なテストを重視します。
 
-## Contact
+- **協力**  
+  お客様の開発チームの一員として、共に課題解決を進めます。
 
-- GitHub: [@songfeng369](https://github.com/songfeng369)
-- Project inquiries: Please open a GitHub issue.
+## 実績・事業内容
 
----
+現在準備中です。開発実績、導入事例、技術情報は順次公開予定です。
 
-> 安定した技術基盤を支える開発パートナー
+## お問い合わせ
+
+- GitHub：[@songfeng369](https://github.com/songfeng369)
+- お問い合わせ：GitHub Issueをご利用ください。
